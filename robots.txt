@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# TODO: sostituisci con l'indirizzo pubblico del repository.
 Sitemap: https://mattiarebonato.github.io/portfolio/sitemap.xml
