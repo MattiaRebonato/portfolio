@@ -12,6 +12,17 @@ export const projects = [
     github: 'https://github.com/MattiaRebonato/TrackerOreLavoro',
     demo: '#',
   },
+  {
+    id: 'texsync',
+    title: 'texsyncTitle',
+    description: 'texsyncDesc',
+    detail: 'texsyncDetail',
+    alt: 'texsyncAlt',
+    image: './assets/signal.svg',
+    tags: ['nodejs', 'yjs'],
+    github: 'https://github.com/MattiaRebonato/TeXSync',
+    demo: '#',
+  },
 ];
 
 export const skills = [
