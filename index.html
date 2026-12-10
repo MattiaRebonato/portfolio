@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="it" data-theme="dark">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b0d12" />
+  <title>Mattia Rebonato | Full-Stack Developer</title>
+  <meta name="description"
+    content="Mattia Rebonato, studente di Ingegneria all’Università di Verona che si dà da fare tra studio e lavoro. Competenze in Java e C, esperienza sul campo e tanta voglia di crescere nello sviluppo software." />
+  <link rel="canonical" href="./" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mattia Rebonato | Full-Stack Developer" />
+  <meta property="og:description"
+    content="Mattia Rebonato, studente di Ingegneria all’Università di Verona che si dà da fare tra studio e lavoro. Competenze in Java e C, esperienza sul campo e tanta voglia di crescere nello sviluppo software." />
+  <meta property="og:locale" content="it_IT" />
+  <!-- TODO: sostituisci il dominio di esempio nei metadati social, in robots.txt e in sitemap.xml. -->
+  <meta property="og:url" content="https://example.org/portfolio/" />
+  <meta property="og:image" content="https://example.org/portfolio/assets/social-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mattia Rebonato | Full-Stack Developer" />
+  <meta name="twitter:description"
+    content="Mattia Rebonato, studente di Ingegneria all’Università di Verona che si dà da fare tra studio e lavoro. Competenze in Java e C, esperienza sul campo e tanta voglia di crescere nello sviluppo software." />
+  <meta name="twitter:image" content="https://example.org/portfolio/assets/social-preview.png" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preload" href="./assets/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "name": "Mattia Rebonato | Full-Stack Developer",
+        "mainEntity": {
+          "@type": "Person",
+          "@id": "#mattia-rebonato",
+          "name": "Mattia Rebonato",
+          "givenName": "Mattia",
+          "familyName": "Rebonato",
+          "email": "mailto:mattia.rebonato31@gmail.com",
+          "alumniOf": { "@type": "CollegeOrUniversity", "name": "Università di Verona" },
+          "knowsAbout": ["Java", "C"]
+        }
+      }
+    </script>
+  <script>
+    try {
+      if (localStorage.getItem('mr-theme') === 'light') document.documentElement.dataset.theme = 'light';
+    } catch { }
+  </script>
+  <link rel="stylesheet" href="./css/style.css" />
+  <script type="module" src="./js/main.js"></script>
+</head>
+
+<body id="top">
+  <a class="skip" href="#main" data-i18n="skip">Vai al contenuto</a>
+  <div class="loader" aria-hidden="true">
+    <img src="./assets/favicon.svg" alt="" width="44" height="44" /><b>MR</b>
+  </div>
+  <header class="site-header">
+    <div class="progress" aria-hidden="true"></div>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" data-label="home" aria-label="mattia.dev — Inizio"><img src="./assets/favicon.svg"
+          width="36" height="36" alt="" /><span>mattia<span class="brand-dot">.</span><span
+            class="brand-suffix">dev</span></span></a>
+      <nav id="nav" data-label="nav" aria-label="Navigazione principale">
+        <a href="#about" data-i18n="about">Chi sono</a>
+        <a href="#skills" data-i18n="skills">Competenze</a>
+        <a href="#education" data-i18n="education">Formazione</a>
+        <template data-projects>
+          <a href="#projects" data-i18n="projects">Progetti</a>
+        </template>
+        <a href="#contact" data-i18n="contact">Contatti</a>
+      </nav>
+      <div class="controls">
+        <button id="theme" class="icon-button" data-label="light" aria-label="Attiva tema chiaro">
+          <svg class="icon" aria-hidden="true">
+            <use href="./assets/icons.svg#sun"></use>
+          </svg><svg class="icon" aria-hidden="true">
+            <use href="./assets/icons.svg#moon"></use>
+          </svg>
+        </button>
+        <button id="language" class="language" data-label="lang" aria-label="IT — Cambia lingua in inglese">
+          <svg class="icon" aria-hidden="true">
+            <use href="./assets/icons.svg#globe"></use>
+          </svg>
+          <span>IT</span>
+        </button>
+        <button id="menu" class="icon-button" aria-expanded="false" aria-controls="nav" data-label="openMenu"
+          aria-label="Apri menu">
+          <i></i><i></i><i></i>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-light" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="intro">
+          <div class="eyebrow"><i></i><span data-i18n="portfolio">Portfolio personale</span></div>
+          <h1 id="name">
+            <span data-i18n="name">Mattia</span><br /><span class="gradient-name"><span
+                data-i18n="surname">Rebonato</span><span>.</span></span>
+          </h1>
+          <div class="role">
+            <svg class="icon" aria-hidden="true">
+              <use href="./assets/icons.svg#terminal"></use>
+            </svg><span data-i18n="role">Full-Stack Developer</span><i aria-hidden="true"></i>
+          </div>
+          <p class="tagline" data-i18n="tagline">Studente di Ingegneria all’Università di Verona con tanta voglia di
+            fare: tra studio e lavoro ho imparato a rimboccarmi le maniche e ora cerco la mia prima opportunità nello
+            sviluppo software.</p>
+          <div class="actions">
+            <a class="btn primary" href="#education"><svg class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#cap"></use>
+              </svg><span data-i18n="view">Il mio percorso</span></a><a class="btn secondary" href="#contact"><svg
+                class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#mail"></use>
+              </svg><span data-i18n="write">Contattami</span></a><a class="btn secondary" href="#" data-cv
+              aria-disabled="true"><svg class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#download"></use>
+              </svg><span data-i18n="cv">Scarica CV</span></a>
+          </div>
+        </div>
+        <div class="art">
+          <svg class="core" width="600" height="460" viewBox="0 0 600 460" role="img" aria-labelledby="core-title">
+            <title id="core-title" data-i18n="abstract">Illustrazione isometrica di un simbolo di codice sospeso su
+              strati di vetro viola e ciano</title>
+            <g aria-hidden="true">
+              <use href="./assets/core.svg#circuit" />
+              <g transform="translate(300 229) rotate(-12) scale(1 .54)">
+                <g class="orbital">
+                  <circle cx="240" r="7" fill="#75deef" opacity=".18" />
+                  <circle cx="240" r="2.7" fill="#b9f4ff" />
+                  <circle cx="-240" r="5" fill="#bca1ff" opacity=".24" />
+                  <circle cx="-240" r="2.3" fill="#d2baff" />
+                </g>
+              </g>
+              <g class="plate plate-base">
+                <use href="./assets/core.svg#base" />
+              </g>
+              <g class="plate plate-mid">
+                <use href="./assets/core.svg#middle" />
+              </g>
+              <g class="plate plate-top">
+                <use href="./assets/core.svg#glass-top" />
+              </g>
+              <g class="plate plate-glyph">
+                <use href="./assets/core.svg#glyph" />
+              </g>
+            </g>
+          </svg>
+          <span class="art-chip java-chip"><svg class="icon" aria-hidden="true">
+              <use href="./assets/icons.svg#java"></use>
+            </svg><span data-i18n="java">Java</span></span>
+          <span class="art-chip c-chip"><b aria-hidden="true">C</b><span data-i18n="c">C</span></span>
+          <button type="button" class="scene-control icon-button" data-label="pauseScene"
+            aria-label="Pausa animazione 3D" aria-pressed="false">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path class="pause-icon" d="M7 5h3v14H7zm7 0h3v14h-3z" />
+              <path class="play-icon" d="m8 5 11 7-11 7z" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="wrap hero-foot">
+        <a class="scroll-hint" href="#about"><svg class="icon" aria-hidden="true">
+            <use href="./assets/icons.svg#mouse"></use>
+          </svg><span data-i18n="scroll">Scorri per esplorare</span></a>
+        <div class="socials">
+          <!-- TODO: sostituisci gli href dei social in js/content.js. -->
+          <a href="#" data-social="github" aria-disabled="true" aria-label="GitHub"><svg class="icon"
+              aria-hidden="true">
+              <use href="./assets/icons.svg#github"></use>
+            </svg></a>
+          <a href="#" data-social="linkedin" aria-disabled="true" aria-label="LinkedIn"><svg class="icon"
+              aria-hidden="true">
+              <use href="./assets/icons.svg#linkedin"></use>
+            </svg></a>
+          <a href="#" data-social="instagram" aria-disabled="true" aria-label="Instagram"><svg class="icon"
+              aria-hidden="true">
+              <use href="./assets/icons.svg#instagram"></use>
+            </svg></a>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap about-grid" id="about" aria-labelledby="about-title">
+      <div class="about-story">
+        <h2 id="about-title">
+          <span class="section-sign" aria-hidden="true">//</span><span data-i18n="about">Chi sono</span>
+        </h2>
+        <p class="bio-lead" data-i18n="bioLead">Studio Ingegneria all'Università di Verona e sviluppo software in Java e
+          C.</p>
+        <p class="bio" data-i18n="bio">Per mantenermi ho lavorato come cameriere e pizzaiolo: nelle serate di punta si
+          impara a stabilire le priorità al volo, coordinarsi con i colleghi e restare lucidi quando il ritmo sale. Lo
+          stesso approccio lo porto nel codice, e ho anche creato un'app che aiuta camerieri e pizzaioli a gestire i
+          propri turni. Cerco un team di sviluppo in cui crescere e contribuire fin da subito.</p>
+        <ul class="about-traits">
+          <li data-i18n="aboutTrait1">Mentalità pratica</li>
+          <li data-i18n="aboutTrait2">Gestione della pressione</li>
+          <li data-i18n="aboutTrait3">Lavoro di squadra</li>
+        </ul>
+      </div>
+      <div class="profile-card">
+        <div class="profile-identity">
+          <div class="avatar" id="avatar">MR</div>
+          <div>
+            <h3>Mattia Rebonato</h3>
+            <p><svg class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#cap"></use>
+              </svg><span data-i18n="uni">Università di Verona</span></p>
+          </div>
+        </div>
+        <dl class="profile-facts">
+          <div>
+            <dt><svg class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#code"></use>
+              </svg><span data-i18n="profileLanguages">Linguaggi</span></dt>
+            <dd><span class="fact-count" data-count="languages">2</span><span id="profile-stack">Java · C</span></dd>
+          </div>
+          <div>
+            <dt><svg class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#globe"></use>
+              </svg><span data-i18n="profileEnglish">Inglese</span></dt>
+            <dd>B2</dd>
+          </div>
+          <div>
+            <dt><svg class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#layers"></use>
+              </svg><span data-i18n="profileInternship">Tirocinio</span></dt>
+            <dd>AddValue</dd>
+          </div>
+          <div>
+            <dt><svg class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#user"></use>
+              </svg><span data-i18n="profileAttitude">Attitudine</span></dt>
+            <dd data-i18n="profileAttitudeVal">Studio &amp; lavoro</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+    <section class="band">
+      <div class="section wrap" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">
+          <span class="section-sign" aria-hidden="true">//</span><span data-i18n="skills">Competenze</span>
+        </h2>
+        <p class="section-intro" data-i18n="skillsIntro">Solide basi tecniche in Java e C costruite all’università,
+          unite a formazione IT certificata e inglese B2.</p>
+        <div class="skill-grid" id="skill-grid"></div>
+      </div>
+    </section>
+    <section class="section wrap" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">
+        <span class="section-sign" aria-hidden="true">//</span><span data-i18n="education">Formazione</span>
+      </h2>
+      <div class="education-layout">
+        <ol class="timeline">
+          <li>
+            <div class="timeline-icon">
+              <svg class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#cap"></use>
+              </svg>
+            </div>
+            <div>
+              <p class="institution" data-i18n="uni">Università di Verona</p>
+              <h3 data-i18n="study">Laurea Magistrale in Ingegneria (in corso)</h3>
+              <p data-i18n="eduBody">
+                Un percorso focalizzato sull’analisi dei problemi complessi, sul pensiero progettuale e sul metodo
+                ingegneristico.
+              </p>
+            </div>
+          </li>
+          <li>
+            <div class="timeline-icon" aria-hidden="true">
+              <svg class="icon">
+                <use href="./assets/icons.svg#cap"></use>
+              </svg>
+            </div>
+            <h3 data-i18n="bachelor">Laurea triennale in Informatica</h3>
+          </li>
+          <li>
+            <div class="timeline-icon" aria-hidden="true">
+              <svg class="icon">
+                <use href="./assets/icons.svg#cap"></use>
+              </svg>
+            </div>
+            <h3 data-i18n="secondary">Studi superiori a indirizzo informatico</h3>
+          </li>
+        </ol>
+        <article class="placement">
+          <div class="eyebrow"><i></i><span data-i18n="placement">Tirocinio curricolare</span></div>
+          <h3>AddValue</h3>
+          <p data-i18n="placementBody">Esperienza di stage curricolare in AddValue durante il percorso universitario, un
+            primo contatto concreto con il mondo aziendale e i flussi di lavoro.</p>
+        </article>
+      </div>
+    </section>
+    <template data-projects>
+      <section class="band">
+        <div class="section wrap" id="projects" aria-labelledby="projects-title">
+          <h2 id="projects-title">
+            <span class="section-sign" aria-hidden="true">//</span><span data-i18n="projects">Progetti</span>
+          </h2>
+          <div class="project-head">
+            <p class="section-intro" data-i18n="projectIntro">
+              Un progetto reale nato dall'esperienza sul campo: dalla sala e dal forno al codice.
+            </p>
+            <div class="filters" id="filters" role="group" data-label="filter" aria-label="Filtra per tecnologia"></div>
+          </div>
+          <div id="project-grid" class="project-grid"></div>
+        </div>
+      </section>
+      <dialog id="detail" aria-labelledby="detail-title">
+        <div id="detail-body"></div>
+        <button id="close" class="icon-button" data-label="close" aria-label="Chiudi">×</button>
+      </dialog>
+    </template>
+    <section class="section wrap contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-box">
+        <div>
+          <div class="eyebrow"><i></i><span data-i18n="contact">Contatti</span></div>
+          <h2 id="contact-title" data-i18n="contactTitle">Mettiamoci in contatto.</h2>
+          <p data-i18n="contactIntro">Cerchi una persona sveglia, affidabile e che non si tira indietro davanti alle
+            sfide per il tuo team junior? Scrivimi, mi farebbe piacere fare due chiacchiere.</p>
+        </div>
+        <div class="contact-actions">
+          <div class="email-box">
+            <a href="mailto:mattia.rebonato31@gmail.com"><svg class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#mail"></use>
+              </svg>mattia.rebonato31@gmail.com</a><button id="copy" class="icon-button" data-label="copy"
+              aria-label="Copia email">
+              <svg class="icon" aria-hidden="true">
+                <use href="./assets/icons.svg#copy"></use>
+              </svg>
+            </button>
+          </div>
+          <div class="socials">
+            <!-- TODO: sostituisci gli href dei social in js/content.js. -->
+            <a href="#" data-social="github" aria-disabled="true" aria-label="GitHub"><svg class="icon"
+                aria-hidden="true">
+                <use href="./assets/icons.svg#github"></use>
+              </svg></a>
+            <a href="#" data-social="linkedin" aria-disabled="true" aria-label="LinkedIn"><svg class="icon"
+                aria-hidden="true">
+                <use href="./assets/icons.svg#linkedin"></use>
+              </svg></a>
+            <a href="#" data-social="instagram" aria-disabled="true" aria-label="Instagram"><svg class="icon"
+                aria-hidden="true">
+                <use href="./assets/icons.svg#instagram"></use>
+              </svg></a>
+          </div>
+          <span id="feedback" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <small>© <span id="year">2026</span> Mattia Rebonato</small><a href="#education"><span
+          data-i18n="education">Formazione</span></a><a href="#top"><span data-i18n="top">Torna all’inizio</span><svg
+          class="icon" aria-hidden="true">
+          <use href="./assets/icons.svg#up"></use>
+        </svg></a>
+    </div>
+  </footer>
+  <div class="cursor" aria-hidden="true"></div>
+</body>
+
+</html>
